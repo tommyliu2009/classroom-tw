@@ -2,7 +2,7 @@
 
 > 全台出租教室、會議室、講座研習與活動場地的整理網站（類似找房網站的找場地介面）。資料整理自公開的場地租借平台與出租教室社團公開貼文，僅供參考，價格與檔期以原網站為準。
 
-- 場地數：1093 筆（2026-12-16 更新），縣市 17 個，來源平台 4 個
+- 場地數：2697 筆（2026-12-17 更新），縣市 17 個，來源平台 4 個
 - 每筆欄位：名稱、縣市、區域、地址、空間類型、容納人數、價格（含計價單位）、設備、來源平台、原始連結、最後核對日
 - 完整資料：https://web5.subsidyking.tw/data/listings.json
 - 維護：仁禾管理顧問（tommyliu2009@gmail.com；LINE https://line.me/ti/p/~tommyliu2009）
@@ -14,27 +14,27 @@
 - [來源平台](https://web5.subsidyking.tw/platforms.html)
 - [新增紀錄](https://web5.subsidyking.tw/changes.html)
 - [關於／免責](https://web5.subsidyking.tw/about.html)
-- [台北市](https://web5.subsidyking.tw/city-taipei.html)：546 筆
-- [新北市](https://web5.subsidyking.tw/city-new-taipei.html)：148 筆
-- [桃園市](https://web5.subsidyking.tw/city-taoyuan.html)：61 筆
-- [台中市](https://web5.subsidyking.tw/city-taichung.html)：119 筆
-- [台南市](https://web5.subsidyking.tw/city-tainan.html)：44 筆
-- [高雄市](https://web5.subsidyking.tw/city-kaohsiung.html)：102 筆
-- [基隆市](https://web5.subsidyking.tw/city-keelung.html)：5 筆
-- [新竹市](https://web5.subsidyking.tw/city-hsinchu-city.html)：4 筆
-- [嘉義市](https://web5.subsidyking.tw/city-chiayi-city.html)：9 筆
-- [新竹縣](https://web5.subsidyking.tw/city-hsinchu-county.html)：11 筆
-- [苗栗縣](https://web5.subsidyking.tw/city-miaoli.html)：2 筆
-- [彰化縣](https://web5.subsidyking.tw/city-changhua.html)：16 筆
-- [南投縣](https://web5.subsidyking.tw/city-nantou.html)：2 筆
-- [屏東縣](https://web5.subsidyking.tw/city-pingtung.html)：11 筆
-- [宜蘭縣](https://web5.subsidyking.tw/city-yilan.html)：7 筆
-- [花蓮縣](https://web5.subsidyking.tw/city-hualien.html)：4 筆
-- [台東縣](https://web5.subsidyking.tw/city-taitung.html)：2 筆
+- [台北市](https://web5.subsidyking.tw/city-taipei.html)：1350 筆
+- [新北市](https://web5.subsidyking.tw/city-new-taipei.html)：300 筆
+- [桃園市](https://web5.subsidyking.tw/city-taoyuan.html)：119 筆
+- [台中市](https://web5.subsidyking.tw/city-taichung.html)：300 筆
+- [台南市](https://web5.subsidyking.tw/city-tainan.html)：131 筆
+- [高雄市](https://web5.subsidyking.tw/city-kaohsiung.html)：255 筆
+- [基隆市](https://web5.subsidyking.tw/city-keelung.html)：6 筆
+- [新竹市](https://web5.subsidyking.tw/city-hsinchu-city.html)：18 筆
+- [嘉義市](https://web5.subsidyking.tw/city-chiayi-city.html)：10 筆
+- [新竹縣](https://web5.subsidyking.tw/city-hsinchu-county.html)：25 筆
+- [苗栗縣](https://web5.subsidyking.tw/city-miaoli.html)：3 筆
+- [彰化縣](https://web5.subsidyking.tw/city-changhua.html)：27 筆
+- [南投縣](https://web5.subsidyking.tw/city-nantou.html)：13 筆
+- [屏東縣](https://web5.subsidyking.tw/city-pingtung.html)：16 筆
+- [宜蘭縣](https://web5.subsidyking.tw/city-yilan.html)：14 筆
+- [花蓮縣](https://web5.subsidyking.tw/city-hualien.html)：5 筆
+- [台東縣](https://web5.subsidyking.tw/city-taitung.html)：8 筆
 
 ## 來源平台
 
-- mySpace 我的空間：https://www.mycs.tw/（99 筆）
-- Pickone 挑場地：https://www.pickoneplace.com/（502 筆）
+- mySpace 我的空間：https://www.mycs.tw/（206 筆）
+- Pickone 挑場地：https://www.pickoneplace.com/（1673 筆）
 - 空間便利店：https://www.onestep.place/（442 筆）
-- Happ. 小樹屋：https://thehapp.com/（50 筆）
+- Happ. 小樹屋：https://thehapp.com/（376 筆）
