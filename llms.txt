@@ -5,7 +5,7 @@
 - 場地數：2888 筆（2026-12-23 更新），縣市 17 個，來源平台 4 個
 - 每筆欄位：名稱、縣市、區域、地址、空間類型、容納人數、價格（含計價單位）、設備、來源平台、原始連結、最後核對日
 - 完整資料：https://web5.subsidyking.tw/data/listings.json
-- 維護：仁禾管理顧問（tommyliu2009@gmail.com；LINE https://line.me/ti/p/~tommyliu2009）
+- 維護：仁禾資訊管理（tommyliu2009@gmail.com；LINE https://line.me/ti/p/~tommyliu2009）
 
 ## 頁面
 
