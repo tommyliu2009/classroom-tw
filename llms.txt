@@ -2,7 +2,7 @@
 
 > 全台出租教室、會議室、講座研習與活動場地的整理網站（類似找房網站的找場地介面）。資料整理自公開的場地租借平台與出租教室社團公開貼文，僅供參考，價格與檔期以原網站為準。
 
-- 場地數：2894 筆（2026-12-24 更新），縣市 17 個，來源平台 4 個
+- 場地數：2892 筆（2026-12-25 更新），縣市 17 個，來源平台 4 個
 - 每筆欄位：名稱、縣市、區域、地址、空間類型、容納人數、價格（含計價單位）、設備、來源平台、原始連結、最後核對日
 - 完整資料：https://web5.subsidyking.tw/data/listings.json
 - 維護：仁禾資訊管理（tommyliu2009@gmail.com；LINE https://line.me/ti/p/~tommyliu2009）
@@ -14,7 +14,7 @@
 - [來源平台](https://web5.subsidyking.tw/platforms.html)
 - [新增紀錄](https://web5.subsidyking.tw/changes.html)
 - [關於／免責](https://web5.subsidyking.tw/about.html)
-- [台北市](https://web5.subsidyking.tw/city-taipei.html)：1409 筆
+- [台北市](https://web5.subsidyking.tw/city-taipei.html)：1407 筆
 - [新北市](https://web5.subsidyking.tw/city-new-taipei.html)：321 筆
 - [桃園市](https://web5.subsidyking.tw/city-taoyuan.html)：140 筆
 - [台中市](https://web5.subsidyking.tw/city-taichung.html)：343 筆
@@ -35,6 +35,6 @@
 ## 來源平台
 
 - mySpace 我的空間：https://www.mycs.tw/（241 筆）
-- Pickone 挑場地：https://www.pickoneplace.com/（1828 筆）
+- Pickone 挑場地：https://www.pickoneplace.com/（1826 筆）
 - 空間便利店：https://www.onestep.place/（449 筆）
 - Happ. 小樹屋：https://thehapp.com/（376 筆）
